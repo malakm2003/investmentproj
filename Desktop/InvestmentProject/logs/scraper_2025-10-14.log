@@ -1,0 +1,235 @@
+2025-10-14 15:22:16,747 - INFO - ============================================================
+2025-10-14 15:22:16,748 - INFO - STARTING DAILY REAL ESTATE SCRAPER
+2025-10-14 15:22:16,748 - INFO - Date: 2025-10-14 15:22:16
+2025-10-14 15:22:16,748 - INFO - ============================================================
+2025-10-14 15:22:17,190 - INFO - ✅ Successfully imported scraper module
+2025-10-14 15:22:17,253 - INFO - ====== WebDriver manager ======
+2025-10-14 15:22:17,762 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-14 15:22:17,908 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-14 15:22:18,055 - INFO - Driver [/Users/malakabdelhamid/.wdm/drivers/chromedriver/mac64/141.0.7390.78/chromedriver-mac-x64/chromedriver] found in cache
+2025-10-14 15:22:19,895 - INFO - Starting OLX scraping...
+2025-10-14 15:22:31,226 - INFO - OLX page title: Properties in Egypt | dubizzle Egypt (OLX)
+2025-10-14 15:22:31,238 - INFO - No listings found with selector: li.EIR5N
+2025-10-14 15:22:31,249 - INFO - No listings found with selector: li[data-cy='l-card']
+2025-10-14 15:22:31,260 - INFO - No listings found with selector: .listing-card
+2025-10-14 15:22:31,272 - INFO - No listings found with selector: [data-cy='l-card']
+2025-10-14 15:22:31,286 - INFO - Found 45 listings with selector: article
+2025-10-14 15:22:31,286 - INFO - Using 45 OLX listings
+2025-10-14 15:22:31,531 - INFO - OLX Listing 1: Title=Apartment for sale in El Shorouk - in front of Springs Compound - close to Suez Road - area 200 square meters - first floor - 3 bedrooms + reception -, Price=EGP 5,100,000, Location=None
+2025-10-14 15:22:31,739 - INFO - OLX Listing 2: Title=Townhouse for sale, ready to be delivered in one year, with a 10% down payment and installments up to 7 years in the Fifth Settlement, Price=EGP 35,406,000, Location=None
+2025-10-14 15:22:31,944 - INFO - OLX Listing 3: Title=Villa for rent in Mivida – fully finished, 3 floors, just minutes from Auc, Price=EGP 115,000, Location=None
+2025-10-14 15:22:32,159 - INFO - OLX Listing 4: Title=Standalone 328 m for sale ready to move view landscape bahry prime location under market price in in Hyde Park, Price=EGP 27,250,000, Location=None
+2025-10-14 15:22:32,374 - INFO - OLX Listing 5: Title=Luxurious Furnished Apartment for Sale at Sodic East - New Cairo, Price=EGP 14,000,000, Location=Cairo
+2025-10-14 15:22:32,530 - INFO - OLX Listing 6: Title=Furnished administrative office for rent in Maadi, 100 square meters, modern finishing, administrative license, Price=EGP 550,000, Location=Maadi
+2025-10-14 15:22:32,780 - INFO - OLX Listing 7: Title=Ready to move and Fully Finished Garden Chalet For Sale in Sia Island - Porto El Sokhna, Price=EGP 4,693,000, Location=None
+2025-10-14 15:22:32,941 - INFO - OLX Listing 8: Title=Factory 8500 m for rent in the tenth of Ramadan, Price=EGP 1,200,000, Location=None
+2025-10-14 15:22:33,149 - INFO - OLX Listing 9: Title=apartment for sale in privado ready to move 146m with 50m garden view wide garden, Price=EGP 16,220,000, Location=None
+2025-10-14 15:22:33,351 - INFO - OLX Listing 10: Title=Unique duplex in Monte Napoleone with 10% down payment and delivery in 2028 - fully finished - in Future City, Price=EGP 10,900,068, Location=None
+2025-10-14 15:22:33,568 - INFO - OLX Listing 11: Title=شقه للايجار كمبوند تاج سيتي فيو مميز جدا تشطيب كامل الترا سوبر لوكس, Price=EGP 27,000, Location=None
+2025-10-14 15:22:33,729 - INFO - OLX Listing 12: Title=Commercial Shop for Rent in Madinaty – Ideal for Car Showroom or Service, Price=EGP 50,000, Location=None
+2025-10-14 15:22:33,932 - INFO - OLX Listing 13: Title=Chalet with a private roof overlooking the sea for sale, overlooking a private swimming pool, Rawda Village, North Coast, in installments, Price=EGP 3,500,000, Location=None
+2025-10-14 15:22:34,117 - INFO - OLX Listing 14: Title=Elegant finished Apartment in pyramids hills, Price=EGP 15,000,000, Location=None
+2025-10-14 15:22:34,300 - INFO - OLX Listing 15: Title=Hot Deal Villa with 33% Cash Discount in Golden Square New Cairo Next to Mountain View Behind the American University, Price=EGP 12,500,000, Location=Cairo
+2025-10-14 15:22:34,463 - INFO - OLX Listing 16: Title=Office duplex for sale ready to move at mountain view, Price=EGP 35,600,000, Location=None
+2025-10-14 15:22:34,675 - INFO - OLX Listing 17: Title=Own a 56m apartment ideal for living or investment on the tourist promenade - Hurghada, Price=EGP 2,632,000, Location=None
+2025-10-14 15:22:34,881 - INFO - OLX Listing 18: Title="Duplex for immediate possession for sale directly from the owner in el Shorok City, 316 m² + 81 m² garden. ", Price=EGP 4,437,140, Location=None
+2025-10-14 15:22:35,066 - INFO - OLX Listing 19: Title=Villas for rent in Yasmine, Price=EGP 14,000, Location=None
+2025-10-14 15:22:35,257 - INFO - OLX Listing 20: Title=Apartment for sale ready for inspection in District 5 - Marakez - Fully finished, Price=EGP 5,800,000, Location=None
+2025-10-14 15:22:35,454 - INFO - OLX Listing 21: Title=Fully Finished with AC’S Ground apartment with garden, Price=EGP 19,550,000, Location=None
+2025-10-14 15:22:35,657 - INFO - OLX Listing 22: Title=With installments up to 15 years, own a 3-bedroom apartment with a direct view of the sea and the Alamein Towers, fully finished, for sale in Mazarine, Price=EGP 9,800,000, Location=None
+2025-10-14 15:22:35,861 - INFO - OLX Listing 23: Title=The most beautiful apartments in Madinaty, furnished apartment for rent in Madinaty, ultra super lux, Price=EGP 23,000, Location=None
+2025-10-14 15:22:36,013 - INFO - OLX Listing 24: Title=Cafe or restaurant for rent in the Fifth Settlement on the South 90th Street, a place with high traffic, Price=EGP 183,500, Location=None
+2025-10-14 15:22:36,199 - INFO - OLX Listing 25: Title=For Sale Villa Townhouse f3 Garden View Total 18 million Installments Delivery in two years in Madinaty G25, Price=EGP 18,800,880, Location=None
+2025-10-14 15:22:36,385 - INFO - OLX Listing 26: Title=For investment in Al-Rehab, an apartment of 120m with a private garden, special finishing, phase four, a small cozy apartment at a bargain price., Price=EGP 6,900,000, Location=Rehab
+2025-10-14 15:22:36,540 - INFO - OLX Listing 27: Title=صيدلية للبيع بمصر الجديدة, Price=EGP 12,500,000, Location=None
+2025-10-14 15:22:36,714 - INFO - OLX Listing 28: Title=For sale in Nasr City, an area of 240m in the most distinguished area of the golden square, the sixth district, intersection of Makram Ebeid and Mostafa El-Nahas - n. s-000-20, Price=EGP 6,500,000, Location=Nasr City
+2025-10-14 15:22:36,904 - INFO - OLX Listing 29: Title=شقه للبيع, Price=EGP 9,200,000, Location=None
+2025-10-14 15:22:37,098 - INFO - OLX Listing 30: Title=Apartment for sale,Ready to move, at a bargain price in Palm Hills - New Cairo, Price=EGP 5,200,000, Location=Cairo
+2025-10-14 15:22:37,296 - INFO - OLX Listing 31: Title=RTM WITH INSTALLMENTS IN NEW GOUNA - SEAVIEW TWIN., Price=EGP 16,120,000, Location=None
+2025-10-14 15:22:37,491 - INFO - OLX Listing 32: Title="Elevated 4BR twinhouse in Golf Ext. , Zone A—L-shape garden, private parking, wide street, open dual view, overlooking Al Guzeira Club. ", Price=EGP 27,000,000, Location=None
+2025-10-14 15:22:37,670 - INFO - OLX Listing 33: Title=Your administrative office with 0% down payment, fully finished, in the heart of 6th of October Mall, IKON Mall, Price=EGP 2,403,000, Location=None
+2025-10-14 15:22:37,899 - INFO - OLX Listing 34: Title=Apartment for sale, fully finished smart home with kitchen gift in Fifth Settlement, immediate delivery new cairo auc, Price=EGP 6,000,000, Location=Cairo
+2025-10-14 15:22:38,120 - INFO - OLX Listing 35: Title=Apartment for sale in Mountain View iCity October Club Park Phase Down payment 2,300 Monthly installment 65,500 Buildings150m 3 bedrooms, Price=EGP 8,200,000, Location=None
+2025-10-14 15:22:38,334 - INFO - OLX Listing 36: Title=FOR SALE - SEAVIEW ONE STORY VILLA RTM - WITH 8Y INSTALLMENTS, Price=EGP 30,000,000, Location=None
+2025-10-14 15:22:38,521 - INFO - OLX Listing 37: Title=Distinct penthouse for sale in October at Chill Out Park, prime location 204m, Price=EGP 8,500,000, Location=None
+2025-10-14 15:22:38,710 - INFO - OLX Listing 38: Title=For sale: a distinctive 190 sqm apartment, corner panoramic view, immediate delivery at North House, Bayt Al-Watan. 35% down payment and installment over 24 months without interest, New Cairo, Price=EGP 4,370,000, Location=Cairo
+2025-10-14 15:22:38,924 - INFO - OLX Listing 39: Title=Apartment for rent in the most distinguished compound in 6th of October, New Giza Compound, Price=EGP 35,000, Location=Giza
+2025-10-14 15:22:39,112 - INFO - OLX Listing 40: Title=STUDIO IN UPTOWN CAIRO GOLF RESIDENCE WITH INSTALLMENTS FOR SALE 64 SQM, Price=EGP 8,000,000, Location=Cairo
+2025-10-14 15:22:39,303 - INFO - OLX Listing 41: Title=A Fully furnished apartment 140 m 2 bedrooms for sale at Cairo Festival City New Cairo Under market price, Price=EGP 15,750,000, Location=Cairo
+2025-10-14 15:22:39,446 - INFO - OLX Listing 42: Title=factory, Price=EGP 12,000,000, Location=None
+2025-10-14 15:22:39,623 - INFO - OLX Listing 43: Title=Ready to move duplex with a prime view in SODIC Villette, Price=EGP 8,700,000, Location=None
+2025-10-14 15:22:39,835 - INFO - OLX Listing 44: Title=Apartment for sale with installments up to 12years in New Cairo and a 50% discount next to Madinaty and close to the Fifth Settlement Mivida and Rehab, Price=EGP 9,000,000, Location=Cairo
+2025-10-14 15:22:40,034 - INFO - OLX Listing 45: Title=The lowest price in the market apartment four bedrooms for sale in palm hills new cairo prime location open view on landscape, Price=EGP 10,750,000, Location=Cairo
+2025-10-14 15:22:40,035 - INFO - OLX scraping complete: 45 new properties, 0 duplicates skipped
+2025-10-14 15:22:40,035 - INFO - Starting Aqarmap scraping...
+2025-10-14 15:22:44,743 - INFO - Aqarmap main page: عقارماب مصر • إبحث عن عقارات للبيع وللايجار بالتقسيط او كاش في مصر
+2025-10-14 15:22:50,398 - INFO - Aqarmap apartment page title: Properties For sale - 327127 Properties For sale| Aqarmap
+2025-10-14 15:22:50,422 - INFO - Found 21 listings with selector: .listing-card
+2025-10-14 15:22:50,423 - INFO - Using 21 Aqarmap listings
+2025-10-14 15:22:50,612 - INFO - Aqarmap Listing 1: Title=8,400,000 EGP, Price=8,400,000 EGP, Location=Greater Cairo / Sengar St.
+2025-10-14 15:22:50,613 - INFO - Duplicate found, skipping: 8,400,000 EGP
+2025-10-14 15:22:50,741 - INFO - Aqarmap Listing 2: Title=8,642,000 EGP, Price=8,642,000 EGP, Location=Ain El Sokhna / Blue Blue Resort - MG
+2025-10-14 15:22:50,741 - INFO - Duplicate found, skipping: 8,642,000 EGP
+2025-10-14 15:22:50,864 - INFO - Aqarmap Listing 3: Title=9,990,000 EGP, Price=9,990,000 EGP, Location=Greater Cairo / Compounds in Sheikh Zayed
+2025-10-14 15:22:50,866 - INFO - Duplicate found, skipping: 9,990,000 EGP
+2025-10-14 15:22:50,999 - INFO - Aqarmap Listing 4: Title=1,800,000 EGP, Price=1,800,000 EGP, Location=Greater Cairo / Elan - Sarai Compound
+2025-10-14 15:22:51,000 - INFO - Duplicate found, skipping: 1,800,000 EGP
+2025-10-14 15:22:51,128 - INFO - Aqarmap Listing 5: Title=20,000,000 EGP, Price=20,000,000 EGP, Location=Greater Cairo / Jirian Compound - Mountain View
+2025-10-14 15:22:51,129 - INFO - Duplicate found, skipping: 20,000,000 EGP
+2025-10-14 15:22:51,258 - INFO - Aqarmap Listing 6: Title=6,329,048 EGP, Price=6,329,048 EGP, Location=Greater Cairo / New Narges
+2025-10-14 15:22:51,258 - INFO - Duplicate found, skipping: 6,329,048 EGP
+2025-10-14 15:22:51,425 - INFO - Aqarmap Listing 7: Title=16,320,000 EGP, Price=16,320,000 EGP, Location=Greater Cairo / Nyoum October Compound - Arab Developers
+2025-10-14 15:22:51,426 - INFO - Duplicate found, skipping: 16,320,000 EGP
+2025-10-14 15:22:51,558 - INFO - Aqarmap Listing 8: Title=4,713,000 EGP, Price=4,713,000 EGP, Location=Greater Cairo / Green Revolution
+2025-10-14 15:22:51,558 - INFO - Duplicate found, skipping: 4,713,000 EGP
+2025-10-14 15:22:51,682 - INFO - Aqarmap Listing 9: Title=4,500,000 EGP, Price=4,500,000 EGP, Location=Greater Cairo / El Fareq Abd El Moneam Ryad St.
+2025-10-14 15:22:51,683 - INFO - Duplicate found, skipping: 4,500,000 EGP
+2025-10-14 15:22:51,807 - INFO - Aqarmap Listing 10: Title=6,329,048 EGP, Price=6,329,048 EGP, Location=Greater Cairo / New Narges
+2025-10-14 15:22:51,808 - INFO - Duplicate found, skipping: 6,329,048 EGP
+2025-10-14 15:22:51,932 - INFO - Aqarmap Listing 11: Title=13,762,500 EGP, Price=13,762,500 EGP, Location=Greater Cairo / Monte Napoleone Compound - Reportage
+2025-10-14 15:22:51,933 - INFO - Duplicate found, skipping: 13,762,500 EGP
+2025-10-14 15:22:52,062 - INFO - Aqarmap Listing 12: Title=4,713,000 EGP, Price=4,713,000 EGP, Location=Greater Cairo / Green Revolution
+2025-10-14 15:22:52,063 - INFO - Duplicate found, skipping: 4,713,000 EGP
+2025-10-14 15:22:52,195 - INFO - Aqarmap Listing 13: Title=7,209,741 EGP, Price=7,209,741 EGP, Location=Greater Cairo / New Narges
+2025-10-14 15:22:52,195 - INFO - Duplicate found, skipping: 7,209,741 EGP
+2025-10-14 15:22:52,325 - INFO - Aqarmap Listing 14: Title=5,831,595 EGP, Price=5,831,595 EGP, Location=Greater Cairo / Jadie Residence - Concrete
+2025-10-14 15:22:52,325 - INFO - Duplicate found, skipping: 5,831,595 EGP
+2025-10-14 15:22:52,459 - INFO - Aqarmap Listing 15: Title=6,329,048 EGP, Price=6,329,048 EGP, Location=Greater Cairo / New Narges
+2025-10-14 15:22:52,460 - INFO - Duplicate found, skipping: 6,329,048 EGP
+2025-10-14 15:22:52,597 - INFO - Aqarmap Listing 16: Title=6,329,048 EGP, Price=6,329,048 EGP, Location=Greater Cairo / New Narges
+2025-10-14 15:22:52,598 - INFO - Duplicate found, skipping: 6,329,048 EGP
+2025-10-14 15:22:52,745 - INFO - Aqarmap Listing 17: Title=7,209,741 EGP, Price=7,209,741 EGP, Location=Greater Cairo / New Narges
+2025-10-14 15:22:52,745 - INFO - Duplicate found, skipping: 7,209,741 EGP
+2025-10-14 15:22:52,881 - INFO - Aqarmap Listing 18: Title=6,329,048 EGP, Price=6,329,048 EGP, Location=Greater Cairo / New Narges
+2025-10-14 15:22:52,882 - INFO - Duplicate found, skipping: 6,329,048 EGP
+2025-10-14 15:22:53,029 - INFO - Aqarmap Listing 19: Title=6,329,048 EGP, Price=6,329,048 EGP, Location=Greater Cairo / New Narges
+2025-10-14 15:22:53,030 - INFO - Duplicate found, skipping: 6,329,048 EGP
+2025-10-14 15:22:53,178 - INFO - Aqarmap Listing 20: Title=4,938,010 EGP, Price=4,938,010 EGP, Location=Greater Cairo / New Narges
+2025-10-14 15:22:53,179 - INFO - Duplicate found, skipping: 4,938,010 EGP
+2025-10-14 15:22:53,179 - INFO - Aqarmap scraping complete: 0 new properties, 20 duplicates skipped
+2025-10-14 15:22:53,180 - INFO - ============================================================
+2025-10-14 15:22:53,180 - INFO - SCRAPING SUMMARY:
+2025-10-14 15:22:53,180 - INFO - OLX: 45 new, 0 duplicates
+2025-10-14 15:22:53,180 - INFO - Aqarmap: 0 new, 20 duplicates
+2025-10-14 15:22:53,180 - INFO - TOTAL: 45 new properties, 20 duplicates skipped
+2025-10-14 15:22:53,180 - INFO - ============================================================
+2025-10-14 15:22:53,471 - INFO - ✅ Daily scraping completed successfully!
+2025-10-14 15:22:53,471 - INFO - ============================================================
+2025-10-14 15:28:47,377 - INFO - ============================================================
+2025-10-14 15:28:47,379 - INFO - STARTING DAILY REAL ESTATE SCRAPER
+2025-10-14 15:28:47,379 - INFO - Date: 2025-10-14 15:28:47
+2025-10-14 15:28:47,379 - INFO - ============================================================
+2025-10-14 15:28:47,998 - INFO - ✅ Successfully imported scraper module
+2025-10-14 15:28:48,044 - INFO - ====== WebDriver manager ======
+2025-10-14 15:28:48,760 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-14 15:28:48,924 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-14 15:28:49,057 - INFO - Driver [/Users/malakabdelhamid/.wdm/drivers/chromedriver/mac64/141.0.7390.78/chromedriver-mac-x64/chromedriver] found in cache
+2025-10-14 15:28:52,223 - INFO - Starting OLX scraping...
+2025-10-14 15:29:03,993 - INFO - OLX page title: Properties in Egypt | dubizzle Egypt (OLX)
+2025-10-14 15:29:04,007 - INFO - No listings found with selector: li.EIR5N
+2025-10-14 15:29:04,019 - INFO - No listings found with selector: li[data-cy='l-card']
+2025-10-14 15:29:04,031 - INFO - No listings found with selector: .listing-card
+2025-10-14 15:29:04,043 - INFO - No listings found with selector: [data-cy='l-card']
+2025-10-14 15:29:04,061 - INFO - Found 45 listings with selector: article
+2025-10-14 15:29:04,064 - INFO - Using 45 OLX listings
+2025-10-14 15:29:04,352 - INFO - OLX Listing 1: Title=S villa for sale ready to move in Taj City park residence prim location, Price=EGP 19,500,000, Location=None
+2025-10-14 15:29:04,578 - INFO - OLX Listing 2: Title=Directly on the Suez Road and next to Open Air Madinaty a 5-room villa for sale in Sarai minutes from Al Burouj and Al Shorouk, Price=EGP 17,600,000, Location=None
+2025-10-14 15:29:04,770 - INFO - OLX Listing 3: Title=Prime Location Fully Finished Building by Palm Hills | 10-Year Installments, Price=EGP 16,000,000, Location=None
+2025-10-14 15:29:05,071 - INFO - OLX Listing 4: Title=Distinct townhouses in Monte Napoleone with a 10% down payment and delivery in 2028 - fully finished - in Future City, Price=EGP 15,700,000, Location=None
+2025-10-14 15:29:05,271 - INFO - OLX Listing 5: Title=Villa for sale in New Sohag compound B_ GARDEN, Price=EGP 10,250,000, Location=None
+2025-10-14 15:29:05,460 - INFO - OLX Listing 6: Title=Pool Viw Fully Furnished Chalet In Piacera For Sale - Ain Sokhna, Price=EGP 4,600,000, Location=None
+2025-10-14 15:29:05,659 - INFO - OLX Listing 7: Title=Apartment for sale, bargain at the old price, in Palm Hills Alexandria, with an open view of the landscape, Price=EGP 7,600,000, Location=Alexandria
+2025-10-14 15:29:05,834 - INFO - OLX Listing 8: Title=تنازل مشروع البوسكو بمدينة المستقبل بالسعر القديم التواصل واتس فقط, Price=EGP 12,600,000, Location=None
+2025-10-14 15:29:06,035 - INFO - OLX Listing 9: Title=Fully Finished+AC's Apartment 129 sqm in ZED TOWERS Shiekh Zayed, Price=EGP 5,320,000, Location=None
+2025-10-14 15:29:06,225 - INFO - OLX Listing 10: Title=Under Market Price | Luxury 3BR Apartment with 117m Garden, Price=EGP 14,000,000, Location=None
+2025-10-14 15:29:06,425 - INFO - OLX Listing 11: Title=Apartment for Sale – Off Abdel Aziz Fahmy Street, Heliopolis, Cairo Modern Building – Prime Location, Price=EGP 5,000,000, Location=Cairo
+2025-10-14 15:29:06,615 - INFO - OLX Listing 12: Title=Apartment 167m With Garden 55m With Air Conditioners At Village West Sheikh Zayed City, Price=EGP 40,000, Location=Sheikh Zayed
+2025-10-14 15:29:06,801 - INFO - OLX Listing 13: Title=Studio for sale in Aroma Village Ain Sokhna, Price=EGP 2,750,000, Location=None
+2025-10-14 15:29:06,986 - INFO - OLX Listing 14: Title=Luxury villa for sale Ready To Move Golf Extension, Price=EGP 17,000,000, Location=None
+2025-10-14 15:29:07,179 - INFO - OLX Listing 15: Title=Villa Prime Location Ready To Move For Sale With Lowest Price In Hyde Park New Cairo, Price=EGP 38,950,000, Location=Cairo
+2025-10-14 15:29:07,348 - INFO - OLX Listing 16: Title=شقه ٢٠١ متر الحي الثامن كمبوند جرين فالي, Price=EGP 7,000,000, Location=None
+2025-10-14 15:29:07,585 - INFO - OLX Listing 17: Title=Directly from the owner, 100 meters for sale, with a wide garden view, sea view and a peripheral location, first residence and peripheral location, Price=EGP 8,050,000, Location=None
+2025-10-14 15:29:07,773 - INFO - OLX Listing 18: Title=50% discount on cash for a 4-bedroom villa for sale in Saray Compound from City of Egypt for Housing and Development, Price=EGP 8,500,000, Location=None
+2025-10-14 15:29:07,979 - INFO - OLX Listing 19: Title=Galleria Moon Valley Amazing Luxury Furnished apartment 2 Bedrooms Very Prime Location Hot Price, Price=EGP 9,750,000, Location=None
+2025-10-14 15:29:08,183 - INFO - OLX Listing 20: Title=Apartment for sale 157m nautical down payment 24% in Bait Al Watan Fifth Settlement New Cairo, Price=EGP 3,179,250, Location=Cairo
+2025-10-14 15:29:08,370 - INFO - OLX Listing 21: Title=Apartment for sale in Icon Compound in the Fifth Settlement in the Golden Square next to the American University - With a down payment of only 5%, Price=EGP 5,200,000, Location=None
+2025-10-14 15:29:08,531 - INFO - OLX Listing 22: Title=Restaurant for sale, 28 m2, on 3 main axes, and in front of the New Administrative Capital, with the longest payment period, badr city, Price=EGP 2,677,500, Location=None
+2025-10-14 15:29:08,732 - INFO - OLX Listing 23: Title=apartment ready to move fully finished&furnished with 2,850dp in compound hyde park new cairo, Price=EGP 9,500,000, Location=Cairo
+2025-10-14 15:29:08,912 - INFO - OLX Listing 24: Title=For Sale | Twinhouse | Sea View | Prime Loctaion | Topaz Ain Sokhna, Price=EGP 11,000,000, Location=None
+2025-10-14 15:29:09,086 - INFO - OLX Listing 25: Title=Office for rent, area 230 m, Hassan Al-Mamoun main street, modern building, Price=EGP 27,000, Location=None
+2025-10-14 15:29:09,270 - INFO - OLX Listing 26: Title=finished apartment in Zed West Compound, Price=EGP 8,000,000, Location=None
+2025-10-14 15:29:09,466 - INFO - OLX Listing 27: Title=Own a semi-finished standalone apartment with immediate delivery, with an area of 641 square meters, on the Direct Axis, immediate delivery, in fron, Price=EGP 13,100,000, Location=None
+2025-10-14 15:29:09,657 - INFO - OLX Listing 28: Title=Chalet With Roof Fully Finished Ready To Move Under Market Price Prime Location in Gaia, Price=EGP 7,500,000, Location=None
+2025-10-14 15:29:09,860 - INFO - OLX Listing 29: Title=Resale apartment 245 m with garden 3 bedrooms for sale with down payment and installments in Mountain View I City New Cairo, Price=EGP 9,799,000, Location=Cairo
+2025-10-14 15:29:10,035 - INFO - OLX Listing 30: Title=Villa for sale with a 50% cash discount, fully finished with air conditioners, with installments up to 12 years in the heart of Mostakbal City | The W, Price=EGP 9,700,000, Location=None
+2025-10-14 15:29:10,270 - INFO - OLX Listing 31: Title=Chalet with garden for sale in north coast Ras El Hekma 2 bedroom first row lagoon, Price=EGP 7,301,000, Location=None
+2025-10-14 15:29:10,496 - INFO - OLX Listing 32: Title=apartment for sale delivery 2026 2 bedrooms under market price in hyde park - new cairo in the golden square, Price=EGP 8,640,000, Location=Cairo
+2025-10-14 15:29:10,696 - INFO - OLX Listing 33: Title=Studio with garden ready to move fully finished prime location on open view in compound fifth square Al marasem 5th Settlement new Cairo golden squar, Price=EGP 8,300,000, Location=Cairo
+2025-10-14 15:29:10,856 - INFO - OLX Listing 34: Title=200m office for rent in Mostafa El Nahhas main street, Nasr City, in a new, luxurious, and modern tower, Price=EGP 27,000, Location=Nasr City
+2025-10-14 15:29:10,857 - INFO - Duplicate found, skipping: 200m office for rent in Mostafa El Nahhas main street, Nasr City, in a new, luxurious, and modern tower
+2025-10-14 15:29:11,060 - INFO - OLX Listing 35: Title=Standalone villa type m for sale at palm hills new cairo with installments ready to move, Price=EGP 24,000,000, Location=Cairo
+2025-10-14 15:29:11,226 - INFO - OLX Listing 36: Title=Administrative headquarters for rent 650m on a main street with a prime location in a modern administrative tower, Price=EGP 110,000, Location=None
+2025-10-14 15:29:11,440 - INFO - OLX Listing 37: Title=Directly from the owner 2 bedroom chalet private garden flat Marina North Coast, Price=EGP 1,800, Location=None
+2025-10-14 15:29:11,641 - INFO - OLX Listing 38: Title=Fully Furnished Ground-Floor Studio with Garden in Village Gate – Palm Hills, New Cairo, Price=EGP 35,000, Location=Cairo
+2025-10-14 15:29:11,846 - INFO - OLX Listing 39: Title=Furnished apartment for rent, 135 sqm, in Roushdy (Officers' Residences - directly on the tram line), Price=EGP 25,000, Location=None
+2025-10-14 15:29:12,050 - INFO - OLX Listing 40: Title=Fully finished Apartment for Sale in Shouyfat, New Cairo, Ready to move , prime location, Price=EGP 7,000,000, Location=Cairo
+2025-10-14 15:29:12,247 - INFO - OLX Listing 41: Title=Duplex for administrative rent in the Seventh District, Sheikh Zayed, Price=EGP 40,000, Location=Sheikh Zayed
+2025-10-14 15:29:12,449 - INFO - OLX Listing 42: Title=شقة دوبلكس في المهندسين, Price=EGP 7,500,000, Location=None
+2025-10-14 15:29:12,620 - INFO - OLX Listing 43: Title=فدان ونصف بجمعيه احمد عرابي بعقد اخضر وعضويه منفصله, Price=EGP 31,000,000, Location=None
+2025-10-14 15:29:12,806 - INFO - OLX Listing 44: Title=استوديو للإيجار كمباوند ايستاون, Price=EGP 45,000, Location=None
+2025-10-14 15:29:12,999 - INFO - OLX Listing 45: Title=With a Prime View Fully Finished Luxury Villa in Mountain View Hyde Park - New Cairo, Price=EGP 17,800,000, Location=Cairo
+2025-10-14 15:29:13,001 - INFO - OLX scraping complete: 44 new properties, 1 duplicates skipped
+2025-10-14 15:29:13,001 - INFO - Starting Aqarmap scraping...
+2025-10-14 15:29:18,289 - INFO - Aqarmap main page: عقارماب مصر • إبحث عن عقارات للبيع وللايجار بالتقسيط او كاش في مصر
+2025-10-14 15:29:23,983 - INFO - Aqarmap apartment page title: Properties For sale - 327133 Properties For sale| Aqarmap
+2025-10-14 15:29:24,001 - INFO - Found 21 listings with selector: .listing-card
+2025-10-14 15:29:24,002 - INFO - Using 21 Aqarmap listings
+2025-10-14 15:29:24,183 - INFO - Aqarmap Listing 1: Title=8,400,000 EGP, Price=8,400,000 EGP, Location=Greater Cairo / Sengar St.
+2025-10-14 15:29:24,185 - INFO - Duplicate found, skipping: 8,400,000 EGP
+2025-10-14 15:29:24,328 - INFO - Aqarmap Listing 2: Title=8,642,000 EGP, Price=8,642,000 EGP, Location=Ain El Sokhna / Blue Blue Resort - MG
+2025-10-14 15:29:24,328 - INFO - Duplicate found, skipping: 8,642,000 EGP
+2025-10-14 15:29:24,464 - INFO - Aqarmap Listing 3: Title=9,990,000 EGP, Price=9,990,000 EGP, Location=Greater Cairo / Compounds in Sheikh Zayed
+2025-10-14 15:29:24,465 - INFO - Duplicate found, skipping: 9,990,000 EGP
+2025-10-14 15:29:24,597 - INFO - Aqarmap Listing 4: Title=1,800,000 EGP, Price=1,800,000 EGP, Location=Greater Cairo / Elan - Sarai Compound
+2025-10-14 15:29:24,597 - INFO - Duplicate found, skipping: 1,800,000 EGP
+2025-10-14 15:29:24,740 - INFO - Aqarmap Listing 5: Title=20,000,000 EGP, Price=20,000,000 EGP, Location=Greater Cairo / Jirian Compound - Mountain View
+2025-10-14 15:29:24,740 - INFO - Duplicate found, skipping: 20,000,000 EGP
+2025-10-14 15:29:24,896 - INFO - Aqarmap Listing 6: Title=6,329,048 EGP, Price=6,329,048 EGP, Location=Greater Cairo / New Narges
+2025-10-14 15:29:24,897 - INFO - Duplicate found, skipping: 6,329,048 EGP
+2025-10-14 15:29:25,047 - INFO - Aqarmap Listing 7: Title=16,320,000 EGP, Price=16,320,000 EGP, Location=Greater Cairo / Nyoum October Compound - Arab Developers
+2025-10-14 15:29:25,048 - INFO - Duplicate found, skipping: 16,320,000 EGP
+2025-10-14 15:29:25,193 - INFO - Aqarmap Listing 8: Title=4,713,000 EGP, Price=4,713,000 EGP, Location=Greater Cairo / Green Revolution
+2025-10-14 15:29:25,193 - INFO - Duplicate found, skipping: 4,713,000 EGP
+2025-10-14 15:29:25,341 - INFO - Aqarmap Listing 9: Title=4,500,000 EGP, Price=4,500,000 EGP, Location=Greater Cairo / El Fareq Abd El Moneam Ryad St.
+2025-10-14 15:29:25,342 - INFO - Duplicate found, skipping: 4,500,000 EGP
+2025-10-14 15:29:25,482 - INFO - Aqarmap Listing 10: Title=6,329,048 EGP, Price=6,329,048 EGP, Location=Greater Cairo / New Narges
+2025-10-14 15:29:25,482 - INFO - Duplicate found, skipping: 6,329,048 EGP
+2025-10-14 15:29:25,613 - INFO - Aqarmap Listing 11: Title=13,762,500 EGP, Price=13,762,500 EGP, Location=Greater Cairo / Monte Napoleone Compound - Reportage
+2025-10-14 15:29:25,614 - INFO - Duplicate found, skipping: 13,762,500 EGP
+2025-10-14 15:29:25,746 - INFO - Aqarmap Listing 12: Title=4,713,000 EGP, Price=4,713,000 EGP, Location=Greater Cairo / Green Revolution
+2025-10-14 15:29:25,747 - INFO - Duplicate found, skipping: 4,713,000 EGP
+2025-10-14 15:29:25,912 - INFO - Aqarmap Listing 13: Title=7,209,741 EGP, Price=7,209,741 EGP, Location=Greater Cairo / New Narges
+2025-10-14 15:29:25,912 - INFO - Duplicate found, skipping: 7,209,741 EGP
+2025-10-14 15:29:26,033 - INFO - Aqarmap Listing 14: Title=5,831,595 EGP, Price=5,831,595 EGP, Location=Greater Cairo / Jadie Residence - Concrete
+2025-10-14 15:29:26,034 - INFO - Duplicate found, skipping: 5,831,595 EGP
+2025-10-14 15:29:26,158 - INFO - Aqarmap Listing 15: Title=6,329,048 EGP, Price=6,329,048 EGP, Location=Greater Cairo / New Narges
+2025-10-14 15:29:26,159 - INFO - Duplicate found, skipping: 6,329,048 EGP
+2025-10-14 15:29:26,282 - INFO - Aqarmap Listing 16: Title=6,329,048 EGP, Price=6,329,048 EGP, Location=Greater Cairo / New Narges
+2025-10-14 15:29:26,282 - INFO - Duplicate found, skipping: 6,329,048 EGP
+2025-10-14 15:29:26,413 - INFO - Aqarmap Listing 17: Title=7,209,741 EGP, Price=7,209,741 EGP, Location=Greater Cairo / New Narges
+2025-10-14 15:29:26,413 - INFO - Duplicate found, skipping: 7,209,741 EGP
+2025-10-14 15:29:26,542 - INFO - Aqarmap Listing 18: Title=6,329,048 EGP, Price=6,329,048 EGP, Location=Greater Cairo / New Narges
+2025-10-14 15:29:26,542 - INFO - Duplicate found, skipping: 6,329,048 EGP
+2025-10-14 15:29:26,665 - INFO - Aqarmap Listing 19: Title=6,329,048 EGP, Price=6,329,048 EGP, Location=Greater Cairo / New Narges
+2025-10-14 15:29:26,666 - INFO - Duplicate found, skipping: 6,329,048 EGP
+2025-10-14 15:29:26,791 - INFO - Aqarmap Listing 20: Title=4,938,010 EGP, Price=4,938,010 EGP, Location=Greater Cairo / New Narges
+2025-10-14 15:29:26,792 - INFO - Duplicate found, skipping: 4,938,010 EGP
+2025-10-14 15:29:26,792 - INFO - Aqarmap scraping complete: 0 new properties, 20 duplicates skipped
+2025-10-14 15:29:26,792 - INFO - ============================================================
+2025-10-14 15:29:26,792 - INFO - SCRAPING SUMMARY:
+2025-10-14 15:29:26,792 - INFO - OLX: 44 new, 1 duplicates
+2025-10-14 15:29:26,792 - INFO - Aqarmap: 0 new, 20 duplicates
+2025-10-14 15:29:26,792 - INFO - TOTAL: 44 new properties, 21 duplicates skipped
+2025-10-14 15:29:26,792 - INFO - ============================================================
+2025-10-14 15:29:27,057 - INFO - ✅ Daily scraping completed successfully!
+2025-10-14 15:29:27,057 - INFO - ============================================================

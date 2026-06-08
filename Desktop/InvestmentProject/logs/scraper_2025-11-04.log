@@ -1,0 +1,292 @@
+2025-11-04 19:01:20,022 - INFO - ============================================================
+2025-11-04 19:01:20,022 - INFO - STARTING DAILY REAL ESTATE SCRAPER
+2025-11-04 19:01:20,022 - INFO - Date: 2025-11-04 19:01:20
+2025-11-04 19:01:20,022 - INFO - ============================================================
+2025-11-04 19:01:21,201 - INFO - ✅ Successfully imported scraper module
+2025-11-04 19:01:21,287 - INFO - Database schema updated with geolocation and beds columns
+2025-11-04 19:01:21,288 - INFO - ====== WebDriver manager ======
+2025-11-04 19:01:21,958 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-04 19:01:22,233 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-04 19:01:22,358 - INFO - Driver [/Users/malakabdelhamid/.wdm/drivers/chromedriver/mac64/142.0.7444.59/chromedriver-mac-x64/chromedriver] found in cache
+2025-11-04 19:01:25,712 - INFO - Starting OLX scraping...
+2025-11-04 19:01:36,780 - INFO - OLX page title: Properties in Egypt | dubizzle Egypt (OLX)
+2025-11-04 19:01:36,792 - INFO - No listings found with selector: li.EIR5N
+2025-11-04 19:01:36,802 - INFO - No listings found with selector: li[data-cy='l-card']
+2025-11-04 19:01:36,812 - INFO - No listings found with selector: .listing-card
+2025-11-04 19:01:36,823 - INFO - No listings found with selector: [data-cy='l-card']
+2025-11-04 19:01:36,837 - INFO - Found 45 listings with selector: article
+2025-11-04 19:01:36,837 - INFO - Using 45 OLX listings
+2025-11-04 19:01:36,885 - INFO -   Price normalized: 'EGP 13,500,000' -> '13500000'
+2025-11-04 19:01:37,094 - INFO - API queries_quota: 60
+2025-11-04 19:01:37,352 - INFO - Geocoded 'Cairo' -> (30.0444196, 31.2357116)
+2025-11-04 19:01:37,355 - INFO - OLX Listing 1: Title=Available apartment for sale, a gem for lovers of spacious areas, model 600 - 265 meters in B3, Price=13500000, Location=Cairo, Rooms=4 rooms, Beds=4, Coords=(30.0444196, 31.2357116)
+2025-11-04 19:01:37,397 - INFO -   Price normalized: 'EGP 3,500,000' -> '3500000'
+2025-11-04 19:01:37,559 - INFO - API queries_quota: 60
+2025-11-04 19:01:37,780 - INFO - Geocoded 'Sheikh Zayed' -> (30.0381736, 30.9793528)
+2025-11-04 19:01:37,783 - INFO - OLX Listing 2: Title=Apartment for Sale – Ready for Immediate Move-in – Fully Finished in VYE Compound, El Sheikh Zayed, Price=3500000, Location=Sheikh Zayed, Rooms=2 rooms, Beds=2, Coords=(30.0381736, 30.9793528)
+2025-11-04 19:01:37,812 - INFO -   Price normalized: 'EGP 20,000,000' -> '20000000'
+2025-11-04 19:01:38,004 - INFO - API queries_quota: 60
+2025-11-04 19:01:38,218 - INFO - Geocoded 'New Capital' -> (30.0185865, 31.7320231)
+2025-11-04 19:01:38,220 - INFO - OLX Listing 3: Title=Resale of a standalone villa tybe b in Celia NewCapital prime location close to services ready for delivery under market price, Price=20000000, Location=New Capital, Rooms=5 rooms, Beds=5, Coords=(30.0185865, 31.7320231)
+2025-11-04 19:01:38,249 - INFO -   Price normalized: 'EGP 3,500,000' -> '3500000'
+2025-11-04 19:01:38,386 - INFO - API queries_quota: 60
+2025-11-04 19:01:38,564 - INFO - Geocoded 'Sheikh Zayed' -> (30.0381736, 30.9793528)
+2025-11-04 19:01:38,567 - INFO - OLX Listing 4: Title=Shop for sale, immediate delivery in the heart of Sheikh Zayed, with a 50% down payment and the rest in installments over two years, in the best, Price=3500000, Location=Sheikh Zayed, Rooms=None, Beds=None, Coords=(30.0381736, 30.9793528)
+2025-11-04 19:01:38,600 - INFO -   Price normalized: 'EGP 14,000,000' -> '14000000'
+2025-11-04 19:01:38,753 - INFO - API queries_quota: 60
+2025-11-04 19:01:38,930 - INFO - Geocoded 'Cairo' -> (30.0444196, 31.2357116)
+2025-11-04 19:01:38,932 - INFO - OLX Listing 5: Title=only 5% Down payment ! Own Your Apartment in Hyde Park New Cairo | Delivery in 1 Year Only!, Price=14000000, Location=Cairo, Rooms=2 rooms, Beds=2, Coords=(30.0444196, 31.2357116)
+2025-11-04 19:01:38,961 - INFO -   Price normalized: 'EGP 3,250,000' -> '3250000'
+2025-11-04 19:01:39,100 - INFO - API queries_quota: 60
+2025-11-04 19:01:39,316 - INFO - Geocoded 'Madinaty' -> (30.0956019, 31.6349305)
+2025-11-04 19:01:39,318 - INFO - OLX Listing 6: Title=Apartment for sale in Madinaty B12, Price=3250000, Location=Madinaty, Rooms=2 rooms, Beds=2, Coords=(30.0956019, 31.6349305)
+2025-11-04 19:01:39,347 - INFO -   Price normalized: 'EGP 9,000,000' -> '9000000'
+2025-11-04 19:01:39,520 - INFO - OLX Listing 7: Title=Chalet with garden Fully finished and furnished ready to move , Azha ain sukhna , for sale at bargain price , prime location , pool view, Price=9000000, Location=None, Rooms=2 rooms, Beds=2, Coords=(None, None)
+2025-11-04 19:01:39,547 - INFO -   Price normalized: 'EGP 5,000,000' -> '5000000'
+2025-11-04 19:01:39,679 - INFO - OLX Listing 8: Title=وحده إداري لكل التخصصات موقع مميز جدا المنصوره, Price=5000000, Location=None, Rooms=None, Beds=None, Coords=(None, None)
+2025-11-04 19:01:39,707 - INFO -   Price normalized: 'EGP 5,000,000' -> '5000000'
+2025-11-04 19:01:39,885 - INFO - OLX Listing 9: Title=Chalet For Sale Sea View in Gouna Red Sea, Price=5000000, Location=None, Rooms=2 rooms, Beds=2, Coords=(None, None)
+2025-11-04 19:01:39,914 - INFO -   Price normalized: 'EGP 80,000,000' -> '80000000'
+2025-11-04 19:01:40,070 - INFO - API queries_quota: 60
+2025-11-04 19:01:40,257 - INFO - Geocoded 'Alexandria' -> (31.2000924, 29.9187387)
+2025-11-04 19:01:40,259 - INFO - OLX Listing 10: Title=شقة 600 متر على البحر في سان ستيفانو - فرصة لأصحاب الرقي والذوق الرفيع, Price=80000000, Location=Alexandria, Rooms=4 rooms, Beds=4, Coords=(31.2000924, 29.9187387)
+2025-11-04 19:01:40,290 - INFO -   Price normalized: 'EGP 6,100,000' -> '6100000'
+2025-11-04 19:01:40,445 - INFO - API queries_quota: 60
+2025-11-04 19:01:40,664 - INFO - Geocoded 'North Coast' -> (30.9653884, 29.5426703)
+2025-11-04 19:01:40,667 - INFO - OLX Listing 11: Title=Chalet for sale immediate delivery with a clear sea view 230 sqm fully finished in Mazarine New Alamein North Coast next to Marassi and Hacienda Bay, Price=6100000, Location=North Coast, Rooms=3 rooms, Beds=3, Coords=(30.9653884, 29.5426703)
+2025-11-04 19:01:40,696 - INFO -   Price normalized: 'EGP 13,545,000' -> '13545000'
+2025-11-04 19:01:40,828 - INFO - API queries_quota: 60
+2025-11-04 19:01:41,005 - INFO - Geocoded 'Cairo' -> (30.0444196, 31.2357116)
+2025-11-04 19:01:41,007 - INFO - OLX Listing 12: Title=Ground Floor Commercial Shop – Immediate Delivery, Price=13545000, Location=Cairo, Rooms=None, Beds=None, Coords=(30.0444196, 31.2357116)
+2025-11-04 19:01:41,037 - INFO -   Price normalized: 'EGP 5,200,000' -> '5200000'
+2025-11-04 19:01:41,214 - INFO - OLX Listing 13: Title=prime location ready to move apartment-green squre, Price=5200000, Location=None, Rooms=3 rooms, Beds=3, Coords=(None, None)
+2025-11-04 19:01:41,242 - INFO -   Price normalized: 'EGP 10,370,000' -> '10370000'
+2025-11-04 19:01:41,366 - INFO - API queries_quota: 60
+2025-11-04 19:01:41,550 - INFO - Geocoded 'Maadi' -> (29.9601561, 31.2569138)
+2025-11-04 19:01:41,553 - INFO - OLX Listing 14: Title="Shop for sale in Zahraa El Maadi, near Al-Waha French School and Palm Al Zahraa Compound. Area: 55 square meters, Price=10370000, Location=Maadi, Rooms=None, Beds=None, Coords=(29.9601561, 31.2569138)
+2025-11-04 19:01:41,582 - INFO -   Price normalized: 'EGP 250,000' -> '250000'
+2025-11-04 19:01:41,734 - INFO - API queries_quota: 60
+2025-11-04 19:01:41,898 - INFO - Geocoded 'Cairo' -> (30.0444196, 31.2357116)
+2025-11-04 19:01:41,901 - INFO - OLX Listing 15: Title=Full floor for rent 700m in Delta Stars Administrative Building with central air conditioning, Price=250000, Location=Cairo, Rooms=None, Beds=None, Coords=(30.0444196, 31.2357116)
+2025-11-04 19:01:41,930 - INFO -   Price normalized: 'EGP 8,400,000' -> '8400000'
+2025-11-04 19:01:42,063 - INFO - API queries_quota: 60
+2025-11-04 19:01:42,233 - INFO - Geocoded 'Madinaty' -> (30.0956019, 31.6349305)
+2025-11-04 19:01:42,235 - INFO - OLX Listing 16: Title=For sale, a villa for less than its price in compound Madinaty ( ready for viewing )., Price=8400000, Location=Madinaty, Rooms=4 rooms, Beds=4, Coords=(30.0956019, 31.6349305)
+2025-11-04 19:01:42,264 - INFO -   Price normalized: 'EGP 15,000,000' -> '15000000'
+2025-11-04 19:01:42,398 - INFO - API queries_quota: 60
+2025-11-04 19:01:42,557 - INFO - Geocoded 'Cairo' -> (30.0444196, 31.2357116)
+2025-11-04 19:01:42,560 - INFO - OLX Listing 17: Title=Townhouse villa for sale in a prime location In Rehab City, New Cairo Model B1, Price=15000000, Location=Cairo, Rooms=4 rooms, Beds=4, Coords=(30.0444196, 31.2357116)
+2025-11-04 19:01:42,589 - INFO -   Price normalized: 'EGP 25,000,000' -> '25000000'
+2025-11-04 19:01:42,734 - INFO - API queries_quota: 60
+2025-11-04 19:01:42,947 - INFO - Geocoded 'Fifth Settlement' -> (30.0084868, 31.4284756)
+2025-11-04 19:01:42,949 - INFO - OLX Listing 18: Title=For sale Villa for less than its price from Qatari Diar in City Gate Compound, next to Mivida in Fifth Settlement, Price=25000000, Location=Fifth Settlement, Rooms=5 rooms, Beds=5, Coords=(30.0084868, 31.4284756)
+2025-11-04 19:01:42,980 - INFO -   Price normalized: 'EGP 11,000,000' -> '11000000'
+2025-11-04 19:01:43,128 - INFO - API queries_quota: 60
+2025-11-04 19:01:43,295 - INFO - Geocoded 'Cairo' -> (30.0444196, 31.2357116)
+2025-11-04 19:01:43,298 - INFO - OLX Listing 19: Title=Apt 160m view landscape Ready To Move Fully Finished with AC'S in Fifth Square new cairo, Price=11000000, Location=Cairo, Rooms=3 rooms, Beds=3, Coords=(30.0444196, 31.2357116)
+2025-11-04 19:01:43,327 - INFO -   Price normalized: 'EGP 10,500,000' -> '10500000'
+2025-11-04 19:01:43,474 - INFO - API queries_quota: 60
+2025-11-04 19:01:43,659 - INFO - Geocoded 'Fifth Settlement' -> (30.0084868, 31.4284756)
+2025-11-04 19:01:43,661 - INFO - OLX Listing 20: Title=Finished apartment for resale in Patio 7 - La Vista - Fifth Settlement, Price=10500000, Location=Fifth Settlement, Rooms=3 rooms, Beds=3, Coords=(30.0084868, 31.4284756)
+2025-11-04 19:01:43,690 - INFO -   Price normalized: 'EGP 2,800,000' -> '2800000'
+2025-11-04 19:01:43,844 - INFO - API queries_quota: 60
+2025-11-04 19:01:44,054 - INFO - Geocoded 'Palm Hills' -> (29.9916168, 31.0289619)
+2025-11-04 19:01:44,057 - INFO - OLX Listing 21: Title=apartment two bedrooms prime location ready to move in capital gardens palm hills, Price=2800000, Location=Palm Hills, Rooms=2 rooms, Beds=2, Coords=(29.9916168, 31.0289619)
+2025-11-04 19:01:44,086 - INFO -   Price normalized: 'EGP 8,750,000' -> '8750000'
+2025-11-04 19:01:44,245 - INFO - API queries_quota: 60
+2025-11-04 19:01:44,433 - INFO - Geocoded '5th Settlement' -> (30.0084868, 31.4284756)
+2025-11-04 19:01:44,436 - INFO - OLX Listing 22: Title=Apartment for sale in district 1 (300) sqm, Price=8750000, Location=5th Settlement, Rooms=4 rooms, Beds=4, Coords=(30.0084868, 31.4284756)
+2025-11-04 19:01:44,465 - INFO -   Price normalized: 'EGP 4,500,000' -> '4500000'
+2025-11-04 19:01:44,637 - INFO - OLX Listing 23: Title=Delivered apartment in a prime location - in Sarai, Price=4500000, Location=None, Rooms=3 rooms, Beds=3, Coords=(None, None)
+2025-11-04 19:01:44,667 - INFO -   Price normalized: 'EGP 24,000,000' -> '24000000'
+2025-11-04 19:01:44,831 - INFO - API queries_quota: 60
+2025-11-04 19:01:45,076 - INFO - Geocoded 'Sodic' -> (30.0711738, 30.9460975)
+2025-11-04 19:01:45,078 - INFO - OLX Listing 24: Title=Duplex Ground fully finished in SODIC Eastown Parks, Price=24000000, Location=Sodic, Rooms=3 rooms, Beds=3, Coords=(30.0711738, 30.9460975)
+2025-11-04 19:01:45,107 - INFO -   Price normalized: 'EGP 24,000' -> '24000'
+2025-11-04 19:01:45,307 - INFO - API queries_quota: 60
+2025-11-04 19:01:45,533 - INFO - Geocoded 'Rehab' -> (30.064626, 31.4881751)
+2025-11-04 19:01:45,535 - INFO - OLX Listing 25: Title=Apartment for rent garden view second floor ready to move in 3 bedrooms in Al Rehab 1, Price=24000, Location=Rehab, Rooms=3 rooms, Beds=3, Coords=(30.064626, 31.4881751)
+2025-11-04 19:01:45,571 - INFO -   Price normalized: 'EGP 175,000' -> '175000'
+2025-11-04 19:01:45,741 - INFO - API queries_quota: 60
+2025-11-04 19:01:45,908 - INFO - Geocoded 'Fifth Settlement' -> (30.0084868, 31.4284756)
+2025-11-04 19:01:45,910 - INFO - OLX Listing 26: Title=For rent, an office inside Centro Mall, Fifth Settlement, Golden Square area, near the American University., Price=175000, Location=Fifth Settlement, Rooms=None, Beds=None, Coords=(30.0084868, 31.4284756)
+2025-11-04 19:01:45,940 - INFO -   Price normalized: 'EGP 29,999,999' -> '29999999'
+2025-11-04 19:01:46,134 - INFO - API queries_quota: 60
+2025-11-04 19:01:46,322 - INFO - Geocoded '5th Settlement' -> (30.0084868, 31.4284756)
+2025-11-04 19:01:46,324 - INFO - OLX Listing 27: Title=للبيع فيلا في قلب التجمع الخامس بجوار مفيدا مباشرا من شركه ديار القطريه, Price=29999999, Location=5th Settlement, Rooms=4 rooms, Beds=4, Coords=(30.0084868, 31.4284756)
+2025-11-04 19:01:46,354 - INFO -   Price normalized: 'EGP 36,750,000' -> '36750000'
+2025-11-04 19:01:46,504 - INFO - API queries_quota: 60
+2025-11-04 19:01:46,697 - INFO - Geocoded 'Giza' -> (30.0130557, 31.2088526)
+2025-11-04 19:01:46,700 - INFO - OLX Listing 28: Title=Villa in New Giza RTM in Special Price for LIMITED TIME - 6th of October, Price=36750000, Location=Giza, Rooms=5 rooms, Beds=5, Coords=(30.0130557, 31.2088526)
+2025-11-04 19:01:46,729 - INFO -   Price normalized: 'EGP 5,550,000' -> '5550000'
+2025-11-04 19:01:46,884 - INFO - API queries_quota: 60
+2025-11-04 19:01:47,053 - INFO - Geocoded '5th Settlement' -> (30.0084868, 31.4284756)
+2025-11-04 19:01:47,056 - INFO - OLX Listing 29: Title=Apartment for sale 185m in Lotus Fifth Settlement, directly from the owner, with a cash discount, near to Mivida compound and AUC 5th settlement, Price=5550000, Location=5th Settlement, Rooms=4 rooms, Beds=4, Coords=(30.0084868, 31.4284756)
+2025-11-04 19:01:47,085 - INFO -   Price normalized: 'EGP 25,000' -> '25000'
+2025-11-04 19:01:47,226 - INFO - API queries_quota: 60
+2025-11-04 19:01:47,420 - INFO - Geocoded 'Mokattam' -> (30.0216667, 31.3033333)
+2025-11-04 19:01:47,422 - INFO - OLX Listing 30: Title=مكتب تشطيب كامل للايجار في ''Diar Business Park'' من المالك مباشرة, Price=25000, Location=Mokattam, Rooms=None, Beds=None, Coords=(30.0216667, 31.3033333)
+2025-11-04 19:01:47,452 - INFO -   Price normalized: 'EGP 4,132,800' -> '4132800'
+2025-11-04 19:01:47,599 - INFO - API queries_quota: 60
+2025-11-04 19:01:47,774 - INFO - Geocoded 'Fifth Settlement' -> (30.0084868, 31.4284756)
+2025-11-04 19:01:47,777 - INFO - OLX Listing 31: Title=Apartment for sale , ready to move , with a prime view of pool in, Fifth Settlement, Price=4132800, Location=Fifth Settlement, Rooms=3 rooms, Beds=3, Coords=(30.0084868, 31.4284756)
+2025-11-04 19:01:47,807 - INFO -   Price normalized: 'EGP 85,000,000' -> '85000000'
+2025-11-04 19:01:47,968 - INFO - API queries_quota: 60
+2025-11-04 19:01:48,136 - INFO - Geocoded 'Cairo' -> (30.0444196, 31.2357116)
+2025-11-04 19:01:48,139 - INFO - OLX Listing 32: Title=Villa for sale, 5 Bedrooms with Maid's and Driver room Semi Finished Lagoon view in Swanlake Residence - New Cairo, Price=85000000, Location=Cairo, Rooms=5 rooms, Beds=5, Coords=(30.0444196, 31.2357116)
+2025-11-04 19:01:48,169 - INFO -   Price normalized: 'EGP 6,500,000' -> '6500000'
+2025-11-04 19:01:48,336 - INFO - API queries_quota: 60
+2025-11-04 19:01:48,532 - INFO - Geocoded 'Mountain View' -> (26.820553, 30.802498)
+2025-11-04 19:01:48,535 - INFO - OLX Listing 33: Title=Apartment for sale, 160 sqm, immediate receipt, with a view on the club and landscape, in installments, prime location in Mountain View I-City, New Ca, Price=6500000, Location=Mountain View, Rooms=3 rooms, Beds=3, Coords=(26.820553, 30.802498)
+2025-11-04 19:01:48,564 - INFO -   Price normalized: 'EGP 8,881,000' -> '8881000'
+2025-11-04 19:01:48,744 - INFO - OLX Listing 34: Title=duplex with a small down payment and installments, Price=8881000, Location=None, Rooms=3 rooms, Beds=3, Coords=(None, None)
+2025-11-04 19:01:48,772 - INFO -   Price normalized: 'EGP 8,200,000' -> '8200000'
+2025-11-04 19:01:48,928 - INFO - API queries_quota: 60
+2025-11-04 19:01:49,125 - INFO - Geocoded 'October' -> (29.9611066, 30.9295985)
+2025-11-04 19:01:49,128 - INFO - OLX Listing 35: Title=The most beautiful apartment for sale in Dream Land, for lovers of luxury, Price=8200000, Location=October, Rooms=3 rooms, Beds=3, Coords=(29.9611066, 30.9295985)
+2025-11-04 19:01:49,158 - INFO -   Price normalized: 'EGP 22,600,000' -> '22600000'
+2025-11-04 19:01:49,290 - INFO - API queries_quota: 60
+2025-11-04 19:01:49,451 - INFO - Geocoded 'Cairo' -> (30.0444196, 31.2357116)
+2025-11-04 19:01:49,453 - INFO - OLX Listing 36: Title=Under Market Price Villa For Sale At Cairo Gate Zayed, Price=22600000, Location=Cairo, Rooms=4 rooms, Beds=4, Coords=(30.0444196, 31.2357116)
+2025-11-04 19:01:49,482 - INFO -   Price normalized: 'EGP 11,400,000' -> '11400000'
+2025-11-04 19:01:49,633 - INFO - API queries_quota: 60
+2025-11-04 19:01:49,799 - INFO - Geocoded 'Cairo' -> (30.0444196, 31.2357116)
+2025-11-04 19:01:49,801 - INFO - OLX Listing 37: Title=Duplex for Sale in Taj City New Cairo, First Settlement, Price=11400000, Location=Cairo, Rooms=3 rooms, Beds=3, Coords=(30.0444196, 31.2357116)
+2025-11-04 19:01:49,830 - INFO -   Price normalized: 'EGP 15,900,000' -> '15900000'
+2025-11-04 19:01:50,022 - INFO - OLX Listing 38: Title=twin house villa fully finished and fully furnished ready to move prime location in azha el ain el sokhna, Price=15900000, Location=None, Rooms=3 rooms, Beds=3, Coords=(None, None)
+2025-11-04 19:01:50,050 - INFO -   Price normalized: 'EGP 33,000,000' -> '33000000'
+2025-11-04 19:01:50,208 - INFO - OLX Listing 39: Title=Standalone villa for sale at a bargain price in Al-Banfsaj 5 villas garden view, Price=33000000, Location=None, Rooms=10 rooms, Beds=10, Coords=(None, None)
+2025-11-04 19:01:50,238 - INFO -   Price normalized: 'EGP 42,000' -> '42000'
+2025-11-04 19:01:50,419 - INFO - API queries_quota: 60
+2025-11-04 19:01:50,579 - INFO - Geocoded 'Alexandria' -> (31.2000924, 29.9187387)
+2025-11-04 19:01:50,582 - INFO - OLX Listing 40: Title=Furnished apartment for rent in Smoha, Brand building, new furniture, Price=42000, Location=Alexandria, Rooms=3 rooms, Beds=3, Coords=(31.2000924, 29.9187387)
+2025-11-04 19:01:50,611 - INFO -   Price normalized: 'EGP 13,667,412' -> '13667412'
+2025-11-04 19:01:50,790 - INFO - API queries_quota: 60
+2025-11-04 19:01:50,959 - INFO - Geocoded '5th Settlement' -> (30.0084868, 31.4284756)
+2025-11-04 19:01:50,962 - INFO - OLX Listing 41: Title=3BR Apartment with Large Terrace in Lake View Residence 2 – Under Market Price, Price=13667412, Location=5th Settlement, Rooms=3 rooms, Beds=3, Coords=(30.0084868, 31.4284756)
+2025-11-04 19:01:50,991 - INFO -   Price normalized: 'EGP 3,289,000' -> '3289000'
+2025-11-04 19:01:51,180 - INFO - OLX Listing 42: Title=AL HAMBRA 1ST AVENUE STUDIO IN Red Sea - HURGHADA NEXT TO CARREFOUR AIRPORT 46 M², Price=3289000, Location=None, Rooms=1 rooms, Beds=1, Coords=(None, None)
+2025-11-04 19:01:51,210 - INFO -   Price normalized: 'EGP 15,900,000' -> '15900000'
+2025-11-04 19:01:51,353 - INFO - API queries_quota: 60
+2025-11-04 19:01:51,516 - INFO - Geocoded 'Giza' -> (30.0130557, 31.2088526)
+2025-11-04 19:01:51,519 - INFO - OLX Listing 43: Title=Ground Floor Apartment with Garden for Sale in Palm Parks In 6 October Giza – 170m with Installments, Price=15900000, Location=Giza, Rooms=3 rooms, Beds=3, Coords=(30.0130557, 31.2088526)
+2025-11-04 19:01:51,548 - INFO -   Price normalized: 'EGP 70,000' -> '70000'
+2025-11-04 19:01:51,694 - INFO - API queries_quota: 60
+2025-11-04 19:01:51,848 - INFO - Geocoded 'Alexandria' -> (31.2000924, 29.9187387)
+2025-11-04 19:01:51,850 - INFO - OLX Listing 44: Title=Shop for rent, 200 m, Gleem (directly Abu Qir Street), Price=70000, Location=Alexandria, Rooms=None, Beds=None, Coords=(31.2000924, 29.9187387)
+2025-11-04 19:01:51,880 - INFO -   Price normalized: 'EGP 10,200,000' -> '10200000'
+2025-11-04 19:01:52,003 - INFO - API queries_quota: 60
+2025-11-04 19:01:52,160 - INFO - Geocoded 'Giza' -> (30.0130557, 31.2088526)
+2025-11-04 19:01:52,163 - INFO - OLX Listing 45: Title=Fully finished Dental Clinic 84m at Meditown New Giza, Price=10200000, Location=Giza, Rooms=None, Beds=None, Coords=(30.0130557, 31.2088526)
+2025-11-04 19:01:52,164 - INFO - OLX scraping complete: 45 new properties, 0 duplicates skipped
+2025-11-04 19:01:52,164 - INFO - Starting Aqarmap scraping...
+2025-11-04 19:01:57,057 - INFO - Aqarmap main page: عقارماب مصر • إبحث عن عقارات للبيع وللايجار بالتقسيط او كاش في مصر
+2025-11-04 19:02:03,814 - INFO - Aqarmap apartment page title: Properties For sale - 351491 Properties For sale| Aqarmap
+2025-11-04 19:02:03,829 - INFO - Found 21 listings with selector: .listing-card
+2025-11-04 19:02:03,830 - INFO - Using 21 Aqarmap listings
+2025-11-04 19:02:03,930 - INFO -   Price normalized: '12,316,000 EGP' -> '12316000'
+2025-11-04 19:02:03,980 - INFO - API queries_quota: 60
+2025-11-04 19:02:04,253 - INFO - Geocoded 'Greater Cairo / Fifth Square Compound - AlMarasem' -> (30.0528315, 31.535404)
+2025-11-04 19:02:04,255 - INFO - Aqarmap Listing 1: Title=12,316,000 EGP, Price=12316000, Location=Greater Cairo / Fifth Square Compound - AlMarasem, Rooms=None, Beds=None, Coords=(30.0528315, 31.535404)
+2025-11-04 19:02:04,258 - INFO - Duplicate found, skipping: 12,316,000 EGP
+2025-11-04 19:02:04,329 - INFO -   Price normalized: '62,500,000 EGP' -> '62500000'
+2025-11-04 19:02:04,371 - INFO - API queries_quota: 60
+2025-11-04 19:02:04,645 - INFO - Geocoded 'Greater Cairo / Oriana Villas - Cairo Festival City Compound' -> (30.0349979, 31.4122701)
+2025-11-04 19:02:04,649 - INFO - Aqarmap Listing 2: Title=62,500,000 EGP, Price=62500000, Location=Greater Cairo / Oriana Villas - Cairo Festival City Compound, Rooms=None, Beds=None, Coords=(30.0349979, 31.4122701)
+2025-11-04 19:02:04,650 - INFO - Duplicate found, skipping: 62,500,000 EGP
+2025-11-04 19:02:04,730 - INFO -   Price normalized: '4,500,000 EGP' -> '4500000'
+2025-11-04 19:02:04,776 - INFO - API queries_quota: 60
+2025-11-04 19:02:04,999 - INFO - Geocoded 'Greater Cairo / Waslet Dahshur Rd' -> (30.0239808, 30.9688481)
+2025-11-04 19:02:05,002 - INFO - Aqarmap Listing 3: Title=4,500,000 EGP, Price=4500000, Location=Greater Cairo / Waslet Dahshur Rd, Rooms=None, Beds=None, Coords=(30.0239808, 30.9688481)
+2025-11-04 19:02:05,003 - INFO - Duplicate found, skipping: 4,500,000 EGP
+2025-11-04 19:02:05,080 - INFO -   Price normalized: '3,113,000 EGP' -> '3113000'
+2025-11-04 19:02:05,171 - INFO - API queries_quota: 60
+2025-11-04 19:02:05,451 - INFO - Geocoded 'Greater Cairo / Lake Park - Taj City Compound' -> (30.0661468, 31.4179809)
+2025-11-04 19:02:05,453 - INFO - Aqarmap Listing 4: Title=3,113,000 EGP, Price=3113000, Location=Greater Cairo / Lake Park - Taj City Compound, Rooms=None, Beds=None, Coords=(30.0661468, 31.4179809)
+2025-11-04 19:02:05,454 - INFO - Duplicate found, skipping: 3,113,000 EGP
+2025-11-04 19:02:05,523 - INFO -   Price normalized: '7,331,500 EGP' -> '7331500'
+2025-11-04 19:02:05,563 - INFO - API queries_quota: 60
+2025-11-04 19:02:05,835 - INFO - Geocoded 'Greater Cairo / IV Business Park - Wealth' -> (30.0061141, 31.429524)
+2025-11-04 19:02:05,837 - INFO - Aqarmap Listing 5: Title=7,331,500 EGP, Price=7331500, Location=Greater Cairo / IV Business Park - Wealth, Rooms=None, Beds=None, Coords=(30.0061141, 31.429524)
+2025-11-04 19:02:05,838 - INFO - Duplicate found, skipping: 7,331,500 EGP
+2025-11-04 19:02:05,912 - INFO -   Price normalized: '12,750,000 EGP' -> '12750000'
+2025-11-04 19:02:05,954 - INFO - API queries_quota: 60
+2025-11-04 19:02:06,177 - INFO - Geocoded 'North Coast / North Edge Towers - City Edge' -> (30.9653884, 29.5426703)
+2025-11-04 19:02:06,179 - INFO - Aqarmap Listing 6: Title=12,750,000 EGP, Price=12750000, Location=North Coast / North Edge Towers - City Edge, Rooms=None, Beds=None, Coords=(30.9653884, 29.5426703)
+2025-11-04 19:02:06,180 - INFO - Duplicate found, skipping: 12,750,000 EGP
+2025-11-04 19:02:06,288 - INFO -   Price normalized: '16,500,000 EGP' -> '16500000'
+2025-11-04 19:02:06,346 - INFO - API queries_quota: 60
+2025-11-04 19:02:06,622 - INFO - Geocoded 'North Coast / Mountain View Ras El Hikma Resort' -> (31.082171, 28.0283681)
+2025-11-04 19:02:06,625 - INFO - Aqarmap Listing 7: Title=16,500,000 EGP, Price=16500000, Location=North Coast / Mountain View Ras El Hikma Resort, Rooms=None, Beds=None, Coords=(31.082171, 28.0283681)
+2025-11-04 19:02:06,709 - INFO -   Price normalized: '11,455,240 EGP' -> '11455240'
+2025-11-04 19:02:06,755 - INFO - API queries_quota: 60
+2025-11-04 19:02:07,019 - INFO - Geocoded 'Greater Cairo / Club Park - Mountain View iCity Compound' -> (30.0691741, 31.59972669999999)
+2025-11-04 19:02:07,021 - INFO - Aqarmap Listing 8: Title=11,455,240 EGP, Price=11455240, Location=Greater Cairo / Club Park - Mountain View iCity Compound, Rooms=None, Beds=None, Coords=(30.0691741, 31.59972669999999)
+2025-11-04 19:02:07,022 - INFO - Duplicate found, skipping: 11,455,240 EGP
+2025-11-04 19:02:07,106 - INFO -   Price normalized: '7,000,000 EGP' -> '7000000'
+2025-11-04 19:02:07,146 - INFO - API queries_quota: 60
+2025-11-04 19:02:07,373 - INFO - Geocoded 'Greater Cairo / Capital Gardens Compound - Palm Hills' -> (30.0444196, 31.2357116)
+2025-11-04 19:02:07,375 - INFO - Aqarmap Listing 9: Title=7,000,000 EGP, Price=7000000, Location=Greater Cairo / Capital Gardens Compound - Palm Hills, Rooms=None, Beds=None, Coords=(30.0444196, 31.2357116)
+2025-11-04 19:02:07,375 - INFO - Duplicate found, skipping: 7,000,000 EGP
+2025-11-04 19:02:07,459 - INFO -   Price normalized: '7,500,000 EGP' -> '7500000'
+2025-11-04 19:02:07,505 - INFO - API queries_quota: 60
+2025-11-04 19:02:07,740 - INFO - Geocoded 'Greater Cairo / Nagib Al Rehani St.' -> (30.0444196, 31.2357116)
+2025-11-04 19:02:07,742 - INFO - Aqarmap Listing 10: Title=7,500,000 EGP, Price=7500000, Location=Greater Cairo / Nagib Al Rehani St., Rooms=None, Beds=None, Coords=(30.0444196, 31.2357116)
+2025-11-04 19:02:07,826 - INFO -   Price normalized: '13,000,000 EGP' -> '13000000'
+2025-11-04 19:02:07,872 - INFO - API queries_quota: 60
+2025-11-04 19:02:08,104 - INFO - Geocoded 'Greater Cairo / Granda Compound - Egygab' -> (30.1191954, 31.6255875)
+2025-11-04 19:02:08,106 - INFO - Aqarmap Listing 11: Title=13,000,000 EGP, Price=13000000, Location=Greater Cairo / Granda Compound - Egygab, Rooms=None, Beds=None, Coords=(30.1191954, 31.6255875)
+2025-11-04 19:02:08,189 - INFO -   Price normalized: '14,305,780 EGP' -> '14305780'
+2025-11-04 19:02:08,230 - INFO - API queries_quota: 60
+2025-11-04 19:02:08,450 - INFO - Geocoded 'Greater Cairo / Mivida Parcel' -> (30.0444196, 31.2357116)
+2025-11-04 19:02:08,452 - INFO - Aqarmap Listing 12: Title=14,305,780 EGP, Price=14305780, Location=Greater Cairo / Mivida Parcel, Rooms=None, Beds=None, Coords=(30.0444196, 31.2357116)
+2025-11-04 19:02:08,453 - INFO - Duplicate found, skipping: 14,305,780 EGP
+2025-11-04 19:02:08,530 - INFO -   Price normalized: '5,200,000 EGP' -> '5200000'
+2025-11-04 19:02:08,577 - INFO - API queries_quota: 60
+2025-11-04 19:02:08,774 - INFO - Geocoded 'Greater Cairo / Neighborhood 1st' -> (30.0444196, 31.2357116)
+2025-11-04 19:02:08,776 - INFO - Aqarmap Listing 13: Title=5,200,000 EGP, Price=5200000, Location=Greater Cairo / Neighborhood 1st, Rooms=None, Beds=None, Coords=(30.0444196, 31.2357116)
+2025-11-04 19:02:08,777 - INFO - Duplicate found, skipping: 5,200,000 EGP
+2025-11-04 19:02:08,864 - INFO -   Price normalized: '3,500,000 EGP' -> '3500000'
+2025-11-04 19:02:08,909 - INFO - API queries_quota: 60
+2025-11-04 19:02:09,088 - INFO - Geocoded 'Greater Cairo / Lake Park - Taj City Compound' -> (30.0661468, 31.4179809)
+2025-11-04 19:02:09,091 - INFO - Aqarmap Listing 14: Title=3,500,000 EGP, Price=3500000, Location=Greater Cairo / Lake Park - Taj City Compound, Rooms=None, Beds=None, Coords=(30.0661468, 31.4179809)
+2025-11-04 19:02:09,091 - INFO - Duplicate found, skipping: 3,500,000 EGP
+2025-11-04 19:02:09,173 - INFO -   Price normalized: '10,200,000 EGP' -> '10200000'
+2025-11-04 19:02:09,213 - INFO - API queries_quota: 60
+2025-11-04 19:02:09,476 - INFO - Geocoded 'Greater Cairo / Green Square Compound - Al Ahly Sabbour' -> (30.0478242, 31.6353317)
+2025-11-04 19:02:09,478 - INFO - Aqarmap Listing 15: Title=10,200,000 EGP, Price=10200000, Location=Greater Cairo / Green Square Compound - Al Ahly Sabbour, Rooms=None, Beds=None, Coords=(30.0478242, 31.6353317)
+2025-11-04 19:02:09,479 - INFO - Duplicate found, skipping: 10,200,000 EGP
+2025-11-04 19:02:09,563 - INFO -   Price normalized: '7,500,000 EGP' -> '7500000'
+2025-11-04 19:02:09,610 - INFO - API queries_quota: 60
+2025-11-04 19:02:09,820 - INFO - Geocoded 'Greater Cairo / 6th Tourist Area' -> (30.0444196, 31.2357116)
+2025-11-04 19:02:09,822 - INFO - Aqarmap Listing 16: Title=7,500,000 EGP, Price=7500000, Location=Greater Cairo / 6th Tourist Area, Rooms=None, Beds=None, Coords=(30.0444196, 31.2357116)
+2025-11-04 19:02:09,823 - INFO - Duplicate found, skipping: 7,500,000 EGP
+2025-11-04 19:02:09,938 - INFO -   Price normalized: '6,850,000 EGP' -> '6850000'
+2025-11-04 19:02:10,042 - INFO - API queries_quota: 60
+2025-11-04 19:02:10,205 - INFO - Geocoded 'Greater Cairo / Capital Gardens Compound - Palm Hills' -> (30.0444196, 31.2357116)
+2025-11-04 19:02:10,207 - INFO - Aqarmap Listing 17: Title=6,850,000 EGP, Price=6850000, Location=Greater Cairo / Capital Gardens Compound - Palm Hills, Rooms=None, Beds=None, Coords=(30.0444196, 31.2357116)
+2025-11-04 19:02:10,208 - INFO - Duplicate found, skipping: 6,850,000 EGP
+2025-11-04 19:02:10,289 - INFO -   Price normalized: '12,500,000 EGP' -> '12500000'
+2025-11-04 19:02:10,328 - INFO - API queries_quota: 60
+2025-11-04 19:02:10,580 - INFO - Geocoded 'Greater Cairo / Centre Ville - Hyde Park Compound' -> (30.0444196, 31.2357116)
+2025-11-04 19:02:10,583 - INFO - Aqarmap Listing 18: Title=12,500,000 EGP, Price=12500000, Location=Greater Cairo / Centre Ville - Hyde Park Compound, Rooms=None, Beds=None, Coords=(30.0444196, 31.2357116)
+2025-11-04 19:02:10,583 - INFO - Duplicate found, skipping: 12,500,000 EGP
+2025-11-04 19:02:10,660 - INFO -   Price normalized: '6,500,000 EGP' -> '6500000'
+2025-11-04 19:02:10,706 - INFO - API queries_quota: 60
+2025-11-04 19:02:10,938 - INFO - Geocoded 'Greater Cairo / The Icon Residence 2 - Style home' -> (30.05498249999999, 31.3362041)
+2025-11-04 19:02:10,940 - INFO - Aqarmap Listing 19: Title=6,500,000 EGP, Price=6500000, Location=Greater Cairo / The Icon Residence 2 - Style home, Rooms=None, Beds=None, Coords=(30.05498249999999, 31.3362041)
+2025-11-04 19:02:10,941 - INFO - Duplicate found, skipping: 6,500,000 EGP
+2025-11-04 19:02:11,022 - INFO -   Price normalized: '8,950,000 EGP' -> '8950000'
+2025-11-04 19:02:11,062 - INFO - API queries_quota: 60
+2025-11-04 19:02:11,231 - INFO - Geocoded 'Greater Cairo / The Icon Residence 2 - Style home' -> (30.05498249999999, 31.3362041)
+2025-11-04 19:02:11,234 - INFO - Aqarmap Listing 20: Title=8,950,000 EGP, Price=8950000, Location=Greater Cairo / The Icon Residence 2 - Style home, Rooms=None, Beds=None, Coords=(30.05498249999999, 31.3362041)
+2025-11-04 19:02:11,235 - INFO - Duplicate found, skipping: 8,950,000 EGP
+2025-11-04 19:02:11,235 - INFO - Aqarmap scraping complete: 3 new properties, 17 duplicates skipped
+2025-11-04 19:02:11,235 - INFO - ============================================================
+2025-11-04 19:02:11,236 - INFO - SCRAPING SUMMARY:
+2025-11-04 19:02:11,236 - INFO - OLX: 45 new, 0 duplicates
+2025-11-04 19:02:11,236 - INFO - Aqarmap: 3 new, 17 duplicates
+2025-11-04 19:02:11,236 - INFO - TOTAL: 48 new properties, 17 duplicates skipped
+2025-11-04 19:02:11,236 - INFO - ============================================================
+2025-11-04 19:02:11,556 - INFO - ✅ Daily scraping completed successfully!
+2025-11-04 19:02:11,556 - INFO - ============================================================

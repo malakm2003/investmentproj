@@ -1,0 +1,201 @@
+.signup-container {
+    padding: 4rem 2rem;
+    background: var(--bg-secondary);
+    min-height: calc(100vh - 160px);
+}
+
+.signup-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+.signup-form-section {
+    position: sticky;
+    top: 100px;
+}
+
+.plan-comparison-section {
+    position: sticky;
+    top: 100px;
+}
+
+.plan-comparison-card {
+    background: white;
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 2.5rem;
+    box-shadow: var(--shadow-lg);
+}
+
+.plan-comparison-card h2 {
+    font-size: 1.875rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+.plan-subtitle {
+    text-align: center;
+    color: var(--text-secondary);
+    margin-bottom: 2rem;
+    font-size: 1rem;
+}
+
+.plans-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.plan-card {
+    border: 2px solid var(--border-color);
+    border-radius: 12px;
+    padding: 2rem;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.plan-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+}
+
+.free-plan {
+    background: white;
+}
+
+.pro-plan {
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%);
+    border-color: var(--primary-color);
+}
+
+.plan-badge {
+    position: absolute;
+    top: -12px;
+    right: 1.5rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: linear-gradient(135deg, #ea580c 0%, #f97316 100%);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    box-shadow: var(--shadow-md);
+}
+
+.plan-header {
+    text-align: center;
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.plan-header h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+}
+
+.plan-price {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.price-amount {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.price-period {
+    font-size: 1rem;
+    color: var(--text-secondary);
+}
+
+.plan-features {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.plan-features li {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.9375rem;
+    color: var(--text-primary);
+}
+
+.plan-features svg {
+    flex-shrink: 0;
+}
+
+.plan-features .disabled {
+    color: var(--text-secondary);
+    text-decoration: line-through;
+}
+
+.plan-features .CheckCircle2 {
+    color: #10b981;
+}
+
+.plan-features .XCircle {
+    color: #9ca3af;
+}
+
+.plan-note {
+    text-align: center;
+    padding: 1rem;
+    background: var(--bg-secondary);
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+}
+
+.plan-note p {
+    margin: 0;
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+}
+
+@media (max-width: 1024px) {
+    .signup-content {
+        grid-template-columns: 1fr;
+    }
+
+    .signup-form-section,
+    .plan-comparison-section {
+        position: static;
+    }
+}
+
+@media (max-width: 768px) {
+    .signup-container {
+        padding: 2rem 1rem;
+    }
+
+    .plan-comparison-card {
+        padding: 1.5rem;
+    }
+
+    .plans-grid {
+        gap: 1rem;
+    }
+
+    .plan-card {
+        padding: 1.5rem;
+    }
+}
